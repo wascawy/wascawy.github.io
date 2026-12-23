@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wascawy: sketch on an infinite canvas</title>
+<meta name="description" content="Wascawy is a free, open-source drawing app with an infinite canvas and infinite zoom. It opens and saves Mischief .art files.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+  :root { color-scheme: light dark; --bg: #f6f3ec; --fg: #1a2a44; --muted: #5a6478; --accent: #b87d12; --card: #fff; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #111a2b; --fg: #ece8df; --muted: #a3abbb; --accent: #e0a63a; --card: #1a2a44; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: var(--bg); color: var(--fg);
+         font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 36rem; padding: 3rem 1.5rem; text-align: center; }
+  img { width: 128px; height: 128px; }
+  h1 { font-size: 2.4rem; margin: .5rem 0 .25rem; letter-spacing: -.01em; }
+  .tag { color: var(--muted); margin: 0 0 1.75rem; font-size: 1.1rem; }
+  p { margin: 0 0 1rem; }
+  .links { display: flex; flex-wrap: wrap; gap: .75rem; justify-content: center; margin: 2rem 0; }
+  .links a { padding: .6rem 1.1rem; border-radius: .6rem; text-decoration: none; font-weight: 600;
+             background: var(--card); color: var(--fg); box-shadow: 0 0 0 1px color-mix(in srgb, var(--fg) 15%, transparent); }
+  .links a.primary { background: var(--accent); color: #fff; box-shadow: none; }
+  .links a:hover { filter: brightness(1.08); }
+  small { color: var(--muted); display: block; font-size: .85rem; line-height: 1.5; }
+  small a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <img src="icon.svg" alt="">
+  <h1>Wascawy</h1>
+  <p class="tag">Sketch on an infinite canvas</p>
+  <p>A free, open-source drawing app: zoom in or out as far as you like and keep drawing.
+     Strokes follow your pen’s pressure and stay sharp at any zoom.</p>
+  <p>It works like the Mischief app and opens and saves Mischief’s <code>.art</code> files.
+     For macOS, Windows and Linux, with Android and iPad on the way.</p>
+  <div class="links">
+    <a class="primary" href="https://github.com/wascawy/wascawy/releases">Download</a>
+    <a href="https://github.com/wascawy/wascawy#readme">About and source</a>
+    <a href="https://github.com/wascawy/wascawy/issues">Report a problem</a>
+  </div>
+  <small>Wascawy is in alpha: keep copies of drawings you care about.
+    Licensed under the <a href="https://github.com/wascawy/wascawy/blob/main/LICENSE">MPL-2.0</a>.
+    Mischief is a trademark of Foundry; Wascawy isn’t affiliated with Foundry.</small>
+</main>
+</body>
+</html>
